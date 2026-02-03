@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 0; /* Thêm padding để không bị mất nội dung khi cuộn */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #74ebd5;
+            margin-bottom: 15px;
+        }
+
+        h1 { color: #2c3e50; margin-bottom: 5px; }
+        
+        /* Thông tin cơ bản */
+        .info-table {
+            width: 100%;
+            margin: 20px 0;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+        .info-table td { padding: 5px 0; text-align: left; }
+        .label { font-weight: bold; color: #4facfe; width: 40%; }
+
+        /* Phần sở thích */
+        .hobbies {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .hobby-item {
+            background: #f0f2f5;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Đoạn văn nghị luận */
+        .about-me {
+            text-align: justify;
+            line-height: 1.6;
+            font-style: italic;
+            color: #555;
+            background: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #4facfe;
+            margin: 20px 0;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+            transition: 0.3s;
+        }
+        .contact-btn:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="web123.png" alt="Avatar" class="profile-img">
+        
+        <h1>Trần Ngọc Thái</h1>
+        <p style="color: #888; margin-top: 0;">Sinh viên trường TVU - Ngành CNTT</p>
+
+        <table class="info-table">
+            <tr><td class="label">Năm sinh:</td><td>2006</td></tr>
+            <tr><td class="label">Quê quán:</td><td>Tiểu Cần</td></tr>
+            <tr><td class="label">MSSV:</td><td>110124256</td></tr>
+        </table>
+
+        <div class="hobbies">
+            <span class="hobby-item">📚 Đọc sách</span>
+            <span class="hobby-item">🎸 Nghe nhạc</span>
+            <span class="hobby-item">💻 Code</span>
+        </div>
+
+        <div class="about-me">
+            "Bước sang năm thứ hai đại học, tôi nhận ra rằng giá trị của một con người không chỉ nằm ở những con số trên bảng điểm, mà ở bản lĩnh đối mặt với những thử thách mới. Đối với tôi, việc học không chỉ là tiếp thu kiến thức, mà là quá trình tự mài giũa tư duy và thái độ sống. Tôi luôn tâm niệm rằng: 'Sự kiên trì chính là khác biệt duy nhất giữa thành công và thất bại'. Mỗi dòng code viết sai, mỗi bài toán khó đều là một bước đệm giúp tôi trưởng thành hơn và sẵn sàng chinh phục những mục tiêu xa hơn trong tương lai."
+        </div>
+
+        <a href="https://www.facebook.com/tr.ngoc.thai.2024" target="_blank" class="contact-btn">Thông tin của mình</a>
+    </div>
+
+</body>
+</html>
